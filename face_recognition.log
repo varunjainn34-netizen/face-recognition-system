@@ -1,0 +1,78 @@
+2026-01-24 20:18:50,899 - INFO - Loading dataset from dataset...
+2026-01-24 20:18:51,807 - DEBUG - Skipping WIN_20260120_16_49_18_Pro.jpg: 0 faces found
+2026-01-24 20:18:52,836 - DEBUG - Skipping WIN_20260120_16_49_20_Pro.jpg: 0 faces found
+2026-01-24 20:18:53,662 - DEBUG - Skipping WIN_20260120_16_49_22_Pro.jpg: 0 faces found
+2026-01-24 20:18:54,474 - DEBUG - Skipping WIN_20260120_16_49_28_Pro.jpg: 0 faces found
+2026-01-24 20:18:55,263 - DEBUG - Skipping WIN_20260120_16_49_29_Pro.jpg: 0 faces found
+2026-01-24 20:18:56,078 - DEBUG - Skipping WIN_20260120_16_49_31_Pro.jpg: 0 faces found
+2026-01-24 20:18:56,891 - DEBUG - Skipping WIN_20260120_16_49_33_Pro.jpg: 0 faces found
+2026-01-24 20:18:57,677 - DEBUG - Skipping WIN_20260120_16_49_34_Pro.jpg: 0 faces found
+2026-01-24 20:18:58,479 - DEBUG - Skipping WIN_20260120_16_49_35_Pro.jpg: 0 faces found
+2026-01-24 20:18:59,292 - DEBUG - Skipping WIN_20260120_16_49_36_Pro.jpg: 0 faces found
+2026-01-24 20:19:00,104 - DEBUG - Skipping WIN_20260120_16_49_37_Pro.jpg: 0 faces found
+2026-01-24 20:19:00,891 - DEBUG - Skipping WIN_20260120_16_49_38_Pro.jpg: 0 faces found
+2026-01-24 20:19:05,931 - DEBUG - Skipping WIN_20260121_20_30_04_Pro.jpg: 0 faces found
+2026-01-24 20:19:06,781 - DEBUG - Skipping WIN_20260121_20_30_06_Pro.jpg: 0 faces found
+2026-01-24 20:19:12,669 - DEBUG - Skipping WIN_20260121_20_58_58_Pro.jpg: 0 faces found
+2026-01-24 20:19:13,663 - DEBUG - Skipping WIN_20260121_20_59_00_Pro.jpg: 2 faces found
+2026-01-24 20:19:14,648 - DEBUG - Skipping WIN_20260121_20_59_01_Pro.jpg: 2 faces found
+2026-01-24 20:19:15,752 - DEBUG - Skipping WIN_20260121_20_59_04_Pro.jpg: 0 faces found
+2026-01-24 20:19:16,869 - DEBUG - Skipping WIN_20260121_20_59_05_Pro.jpg: 0 faces found
+2026-01-24 20:19:17,872 - DEBUG - Skipping WIN_20260121_20_59_07_Pro.jpg: 2 faces found
+2026-01-24 20:19:18,910 - DEBUG - Skipping WIN_20260121_20_59_09_Pro.jpg: 0 faces found
+2026-01-24 20:19:19,832 - DEBUG - Skipping WIN_20260121_20_59_11_Pro.jpg: 0 faces found
+2026-01-24 20:19:20,721 - DEBUG - Skipping WIN_20260121_20_59_12_Pro.jpg: 0 faces found
+2026-01-24 20:19:23,962 - DEBUG - Skipping WIN_20260121_21_05_04_Pro.jpg: 0 faces found
+2026-01-24 20:19:28,567 - DEBUG - Skipping WIN_20260121_21_05_07_Pro.jpg: 2 faces found
+2026-01-24 20:19:30,765 - DEBUG - Skipping WIN_20260121_21_12_39_Pro.jpg: 2 faces found
+2026-01-24 20:19:31,746 - DEBUG - Skipping WIN_20260121_21_12_41_Pro.jpg: 3 faces found
+2026-01-24 20:19:32,705 - DEBUG - Skipping WIN_20260121_21_12_46_Pro.jpg: 0 faces found
+2026-01-24 20:19:34,955 - DEBUG - Skipping WIN_20260121_21_12_50_Pro.jpg: 0 faces found
+2026-01-24 20:19:35,946 - DEBUG - Skipping WIN_20260121_21_12_51_Pro.jpg: 0 faces found
+2026-01-24 20:19:36,910 - DEBUG - Skipping WIN_20260121_21_12_53_Pro.jpg: 0 faces found
+2026-01-24 20:19:37,860 - DEBUG - Skipping WIN_20260121_21_12_54_Pro.jpg: 0 faces found
+2026-01-24 20:19:38,836 - DEBUG - Skipping WIN_20260121_21_12_55_Pro.jpg: 0 faces found
+2026-01-24 20:19:39,846 - DEBUG - Skipping WIN_20260121_21_12_57_Pro.jpg: 0 faces found
+2026-01-24 20:19:41,888 - DEBUG - Skipping WIN_20260121_21_14_51_Pro.jpg: 0 faces found
+2026-01-24 20:19:44,993 - DEBUG - Skipping WIN_20260121_21_14_53_Pro.jpg: 0 faces found
+2026-01-24 20:19:45,832 - DEBUG - Skipping WIN_20260121_21_14_54_Pro.jpg: 0 faces found
+2026-01-24 20:19:47,968 - DEBUG - Recognized: varun (distance: 0.423)
+2026-01-24 20:19:48,280 - DEBUG - Recognized: varun (distance: 0.384)
+2026-01-24 20:19:48,616 - DEBUG - Recognized: varun (distance: 0.369)
+2026-01-24 20:19:48,940 - DEBUG - Recognized: varun (distance: 0.364)
+2026-01-24 20:19:49,282 - DEBUG - Recognized: varun (distance: 0.363)
+2026-01-24 20:19:49,609 - DEBUG - Recognized: varun (distance: 0.350)
+2026-01-24 20:19:50,072 - DEBUG - Recognized: varun (distance: 0.357)
+2026-01-24 20:19:50,565 - DEBUG - Recognized: varun (distance: 0.369)
+2026-01-24 20:19:50,902 - DEBUG - Recognized: varun (distance: 0.378)
+2026-01-24 20:19:51,347 - DEBUG - Recognized: varun (distance: 0.390)
+2026-01-24 20:19:51,710 - DEBUG - Recognized: varun (distance: 0.397)
+2026-01-24 20:19:52,978 - DEBUG - Recognized: varun (distance: 0.400)
+2026-01-24 20:19:53,460 - DEBUG - Recognized: varun (distance: 0.412)
+2026-01-24 20:19:55,539 - DEBUG - Recognized: varun (distance: 0.452)
+2026-01-24 20:19:57,265 - DEBUG - Recognized: varun (distance: 0.366)
+2026-01-24 20:19:57,564 - DEBUG - Recognized: varun (distance: 0.375)
+2026-01-24 20:20:00,257 - DEBUG - Recognized: varun (distance: 0.383)
+2026-01-24 20:20:00,566 - DEBUG - Recognized: varun (distance: 0.375)
+2026-01-24 20:20:00,862 - DEBUG - Recognized: varun (distance: 0.384)
+2026-01-24 20:20:01,162 - DEBUG - Recognized: varun (distance: 0.389)
+2026-01-24 20:20:01,475 - DEBUG - Recognized: varun (distance: 0.394)
+2026-01-24 20:20:01,976 - DEBUG - Recognized: varun (distance: 0.395)
+2026-01-24 20:20:02,388 - DEBUG - Recognized: varun (distance: 0.400)
+2026-01-24 20:20:02,765 - DEBUG - Recognized: varun (distance: 0.399)
+2026-01-24 20:20:03,163 - DEBUG - Recognized: varun (distance: 0.398)
+2026-01-24 20:20:03,520 - DEBUG - Recognized: varun (distance: 0.395)
+2026-01-24 20:20:15,134 - DEBUG - Recognized: varun (distance: 0.549)
+2026-01-24 20:20:24,374 - DEBUG - Recognized: varun (distance: 0.516)
+2026-01-24 20:20:24,648 - DEBUG - Recognized: varun (distance: 0.519)
+2026-01-24 20:20:24,953 - DEBUG - Recognized: varun (distance: 0.523)
+2026-01-24 20:20:25,253 - DEBUG - Recognized: varun (distance: 0.524)
+2026-01-24 20:20:25,555 - DEBUG - Recognized: varun (distance: 0.526)
+2026-01-24 20:20:25,847 - DEBUG - Recognized: varun (distance: 0.529)
+2026-01-24 20:20:26,147 - DEBUG - Recognized: varun (distance: 0.532)
+2026-01-24 20:20:26,432 - DEBUG - Recognized: varun (distance: 0.532)
+2026-01-24 20:20:26,708 - DEBUG - Recognized: varun (distance: 0.539)
+2026-01-24 20:20:26,990 - DEBUG - Recognized: varun (distance: 0.541)
+2026-01-24 20:20:31,361 - DEBUG - Recognized: varun (distance: 0.376)
+2026-01-24 20:20:33,892 - DEBUG - Recognized: varun (distance: 0.447)
+2026-01-24 20:20:33,893 - INFO - Shutting down...
